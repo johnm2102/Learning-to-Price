@@ -42,7 +42,7 @@
   "training_objective": "scaled MSE",
   "checkpoint_selection": "validation scaled MSE with min_delta",
   "architecture_selection": "mean validation MAE",
-  "reused_saved_runs": true,
+  "reused_saved_runs": false,
   "batch_size": 64,
   "learning_rate": 0.001,
   "features": [

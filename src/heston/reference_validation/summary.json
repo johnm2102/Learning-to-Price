@@ -26,9 +26,9 @@
   "independent_all_within_tolerance": true,
   "benchmark_repeats": 5,
   "timing_median_ms_per_option": {
-    "32": 0.17604607000066608,
-    "64": 0.389695369999572,
-    "128": 1.08103115999711
+    "32": 0.31919443999868236,
+    "64": 0.6171042599999055,
+    "128": 1.786221510001269
   },
   "tolerances": {
     "convergence": 1e-05,
